@@ -1,0 +1,18 @@
+:root {
+  --tms-bg: #f8fafc;
+  --tms-surface: #ffffff;
+  --tms-surface-muted: #f1f5f9;
+  --tms-border: #e2e8f0;
+  --tms-text: #0f172a;
+  --tms-text-muted: #475569;
+  --tms-primary: #0f766e;
+  --tms-primary-fg: #ffffff;
+  --tms-danger: #b91c1c;
+  --tms-danger-bg: #fef2f2;
+  --tms-warning: #b45309;
+  --tms-warning-bg: #fffbeb;
+  --tms-radius-md: 0.75rem;
+  --tms-radius-lg: 1rem;
+  --tms-shell-max-width: 480px;
+  --tms-touch-min: 44px;
+}
