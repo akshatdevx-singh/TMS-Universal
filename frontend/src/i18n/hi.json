@@ -39,22 +39,34 @@
     "subtitle": "प्रॉपर्टी, फ्लोर, कमरा और मीटर प्रबंधन माइलस्टोन 2 में बनेगा।",
     "unitsLabel": "कमरे / यूनिट",
     "occupied": "किराये पर",
-    "vacant": "खाली"
+    "vacant": "खाली",
+    "structure": {
+      "entire": "पूरा मकान",
+      "floor": "फ्लोर के हिसाब से",
+      "room": "कमरे के हिसाब से",
+      "mixed": "मिला-जुला"
+    }
   },
   "tenants": {
     "title": "किरायेदार",
     "subtitle": "किरायेदार जोड़ना, दस्तावेज़ और खाली करना माइलस्टोन 3–5 में बनेगा।",
     "statusActive": "चालू",
     "statusSettlementPending": "हिसाब बाकी",
-    "statusClosed": "बंद"
+    "statusClosed": "बंद",
+    "language": {
+      "en": "अंग्रेज़ी",
+      "hi": "सरल हिंदी"
+    }
   },
   "money": {
     "title": "बिल और पैसे",
     "subtitle": "बिल बनाना, भुगतान और पानी का हिसाब माइलस्टोन 4 में बनेगा।",
-    "billStatusPartial": "आंशिक जमा",
-    "billStatusPaid": "जमा",
-    "billStatusPending": "बाकी",
-    "billStatusCancelled": "रद्द",
+    "billStatus": {
+      "partial": "आंशिक जमा",
+      "paid": "जमा",
+      "pending": "बाकी",
+      "cancelled": "रद्द"
+    },
     "overdue": "तारीख निकल गई"
   },
   "settings": {

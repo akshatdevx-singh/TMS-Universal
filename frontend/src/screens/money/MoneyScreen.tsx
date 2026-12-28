@@ -40,9 +40,16 @@ export function MoneyScreen() {
                 <p className="font-semibold text-[var(--tms-text)]">
                   {formatINR(bill.total)}
                 </p>
-                <span className="rounded-full bg-[var(--tms-surface-muted)] px-2.5 py-0.5 text-xs font-medium text-[var(--tms-text-muted)]">
-                  {bill.payStatus}
-                </span>
+                <div className="flex items-center gap-1.5">
+                  {bill.overdue ? (
+                    <span className="rounded-full bg-[var(--tms-danger-bg)] px-2 py-0.5 text-xs font-medium text-[var(--tms-danger)]">
+                      {t('money.overdue')}
+                    </span>
+                  ) : null}
+                  <span className="rounded-full bg-[var(--tms-surface-muted)] px-2.5 py-0.5 text-xs font-medium text-[var(--tms-text-muted)]">
+                    {t(`money.billStatus.${bill.payStatus}`)}
+                  </span>
+                </div>
               </div>
               <p className="mt-1 text-xs text-[var(--tms-text-muted)]">
                 {formatDateIST(bill.dueDate, language)}

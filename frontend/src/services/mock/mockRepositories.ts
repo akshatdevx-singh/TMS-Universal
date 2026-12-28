@@ -27,12 +27,16 @@ import {
 export interface MockServiceOptions {
   initialRole?: WorkspaceRole | null;
   simulateError?: boolean;
+  simulateAuthError?: boolean;
+  simulateWorkspaceError?: boolean;
 }
 
 export function createMockServices(options: MockServiceOptions = {}): ServiceRegistry {
-  let activeRole: WorkspaceRole | null =
-    options.initialRole === undefined ? 'owner' : options.initialRole;
+  // Default launch state is unauthenticated so the user starts at /login.
+  let activeRole: WorkspaceRole | null = options.initialRole ?? null;
   const simulateError = options.simulateError ?? false;
+  const simulateAuthError = options.simulateAuthError ?? false;
+  const simulateWorkspaceError = options.simulateWorkspaceError ?? false;
 
   const maybeThrow = () => {
     if (simulateError) {
@@ -42,6 +46,9 @@ export function createMockServices(options: MockServiceOptions = {}): ServiceReg
 
   const auth: AuthRepo = {
     async getSession(): Promise<AuthSession | null> {
+      if (simulateAuthError) {
+        throw new Error('not_authorised');
+      }
       if (!activeRole) return null;
       return {
         user: activeRole === 'owner' ? MOCK_OWNER_USER : MOCK_CO_OWNER_USER,
@@ -49,13 +56,16 @@ export function createMockServices(options: MockServiceOptions = {}): ServiceReg
       };
     },
     async signInMock(role: WorkspaceRole): Promise<AuthSession> {
+      if (simulateAuthError) {
+        throw new Error('not_authorised');
+      }
       activeRole = role;
       return {
         user: role === 'owner' ? MOCK_OWNER_USER : MOCK_CO_OWNER_USER,
         isAuthenticated: true,
       };
     },
-    async signOutMock(): Promise<void> {
+    async signOut(): Promise<void> {
       activeRole = null;
     },
   };
@@ -63,11 +73,17 @@ export function createMockServices(options: MockServiceOptions = {}): ServiceReg
   const workspace: WorkspaceRepo = {
     async listWorkspaces() {
       maybeThrow();
+      if (simulateWorkspaceError) {
+        throw new Error('not_authorised');
+      }
       const role = activeRole ?? 'owner';
       return MOCK_WORKSPACES.map((w) => ({ ...w, role }));
     },
     async getCurrentWorkspace(workspaceId: string) {
       maybeThrow();
+      if (simulateWorkspaceError) {
+        throw new Error('not_authorised');
+      }
       const found = MOCK_WORKSPACES.find((w) => w.id === workspaceId);
       if (!found) return null;
       return { ...found, role: activeRole ?? 'owner' };

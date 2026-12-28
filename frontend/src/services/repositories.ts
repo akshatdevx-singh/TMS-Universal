@@ -15,8 +15,9 @@ import type {
 
 export interface AuthRepo {
   getSession(): Promise<AuthSession | null>;
-  signInMock(role: WorkspaceRole): Promise<AuthSession>;
-  signOutMock(): Promise<void>;
+  signOut(): Promise<void>;
+  /** Mock-only demo sign-in for Milestone 1 before auth method is decided. */
+  signInMock?: (role: WorkspaceRole) => Promise<AuthSession>;
 }
 
 export interface WorkspaceRepo {

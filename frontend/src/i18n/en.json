@@ -39,22 +39,34 @@
     "subtitle": "Property, floor, unit, and meter management will be implemented in Milestone 2.",
     "unitsLabel": "Units",
     "occupied": "Occupied",
-    "vacant": "Vacant"
+    "vacant": "Vacant",
+    "structure": {
+      "entire": "Entire Building",
+      "floor": "Floor-wise",
+      "room": "Room-wise",
+      "mixed": "Mixed"
+    }
   },
   "tenants": {
     "title": "Tenants",
     "subtitle": "Tenant onboarding, documents, and exit flows will be implemented in Milestones 3–5.",
     "statusActive": "Active",
     "statusSettlementPending": "Settlement Pending",
-    "statusClosed": "Closed"
+    "statusClosed": "Closed",
+    "language": {
+      "en": "English",
+      "hi": "Simple Hindi"
+    }
   },
   "money": {
     "title": "Billing & Money",
     "subtitle": "Billing, payment recording, and common-water workflows will be implemented in Milestone 4.",
-    "billStatusPartial": "Partial",
-    "billStatusPaid": "Paid",
-    "billStatusPending": "Pending",
-    "billStatusCancelled": "Cancelled",
+    "billStatus": {
+      "partial": "Partial",
+      "paid": "Paid",
+      "pending": "Pending",
+      "cancelled": "Cancelled"
+    },
     "overdue": "Overdue"
   },
   "settings": {

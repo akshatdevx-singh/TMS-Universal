@@ -40,7 +40,7 @@ export function PropertiesScreen() {
               <div className="flex items-center justify-between gap-2">
                 <p className="font-semibold text-[var(--tms-text)]">{prop.name}</p>
                 <span className="rounded-full bg-[var(--tms-surface-muted)] px-2.5 py-0.5 text-xs font-medium text-[var(--tms-text-muted)]">
-                  {prop.structure}
+                  {t(`properties.structure.${prop.structure}`)}
                 </span>
               </div>
               {prop.city ? (

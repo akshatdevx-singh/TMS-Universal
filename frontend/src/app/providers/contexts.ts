@@ -13,6 +13,8 @@ export interface AuthContextValue {
   session: AuthSession | null;
   workspace: Workspace | null;
   isLoading: boolean;
+  authError: string | null;
+  retryAuth: () => Promise<void>;
   signInMock: (role: WorkspaceRole) => Promise<void>;
   signOutMock: () => Promise<void>;
 }

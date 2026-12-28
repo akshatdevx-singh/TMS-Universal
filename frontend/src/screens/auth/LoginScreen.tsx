@@ -1,11 +1,12 @@
 import { useNavigate } from 'react-router-dom';
+import { ErrorBanner } from '../../components/feedback/ErrorBanner';
 import { LanguageSwitcher } from '../../components/ui/LanguageSwitcher';
 import { useAuth } from '../../hooks/useAuth';
 import { useI18n } from '../../hooks/useI18n';
 
 export function LoginScreen() {
   const { t } = useI18n();
-  const { signInMock } = useAuth();
+  const { signInMock, authError, retryAuth } = useAuth();
   const navigate = useNavigate();
 
   const handleSignIn = async (role: 'owner' | 'co_owner') => {
@@ -20,6 +21,10 @@ export function LoginScreen() {
           <span className="text-lg font-bold text-[var(--tms-primary)]">{t('app.name')}</span>
           <LanguageSwitcher />
         </div>
+
+        {authError ? (
+          <ErrorBanner errorCode={authError} onRetry={() => void retryAuth()} />
+        ) : null}
 
         <div className="space-y-4 rounded-2xl border border-[var(--tms-border)] bg-[var(--tms-surface)] p-6">
           <h1 className="text-xl font-semibold text-[var(--tms-text)]">{t('auth.loginTitle')}</h1>

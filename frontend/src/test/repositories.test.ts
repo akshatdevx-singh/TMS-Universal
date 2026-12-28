@@ -2,6 +2,11 @@ import { describe, expect, it } from 'vitest';
 import { createMockServices } from '../services/mock/mockRepositories';
 
 describe('mock repositories', () => {
+  it('defaults to unauthenticated session on first launch', async () => {
+    const services = createMockServices();
+    expect(await services.auth.getSession()).toBeNull();
+  });
+
   it('returns deterministic mock workspace, properties, tenants, bills, and meters', async () => {
     const services = createMockServices({ initialRole: 'owner' });
     const workspaces = await services.workspace.listWorkspaces();
@@ -18,20 +23,21 @@ describe('mock repositories', () => {
 
     expect(properties.length).toBeGreaterThan(0);
     expect(tenants.length).toBeGreaterThan(0);
+    expect(tenants.every((t) => t.primaryPhone.startsWith('000-DEMO-'))).toBe(true);
     expect(bills.length).toBeGreaterThan(0);
     expect(meters.length).toBeGreaterThan(0);
   });
 
   it('supports mock auth role switching and sign-out', async () => {
-    const services = createMockServices({ initialRole: null });
+    const services = createMockServices();
     expect(await services.auth.getSession()).toBeNull();
 
-    const coOwner = await services.auth.signInMock('co_owner');
+    const coOwner = await services.auth.signInMock!('co_owner');
     expect(coOwner.isAuthenticated).toBe(true);
     const workspaces = await services.workspace.listWorkspaces();
     expect(workspaces[0]?.role).toBe('co_owner');
 
-    await services.auth.signOutMock();
+    await services.auth.signOut();
     expect(await services.auth.getSession()).toBeNull();
   });
 

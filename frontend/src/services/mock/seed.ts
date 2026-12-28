@@ -26,11 +26,11 @@ export const MOCK_CO_OWNER_USER: MockUser = {
 export const MOCK_WORKSPACES: Workspace[] = [
   {
     id: '10000000-0000-0000-0000-000000000001',
-    name: 'Sample Niwas Workspace',
+    name: 'Demo Niwas Workspace',
     ownerId: MOCK_OWNER_USER.id,
     role: 'owner',
-    upiId: 'sample-landlord@upi',
-    upiName: 'Sample Landlord',
+    upiId: 'demo-only@example.invalid',
+    upiName: 'Demo Landlord',
     deletedAt: null,
   },
 ];
@@ -95,6 +95,10 @@ export const MOCK_UNITS: UnitSummary[] = [
   },
 ];
 
+/**
+ * Fictional, non-dialable placeholder phone values for mock UI display only.
+ * Note: Production `tenant_phones` enforces `^[1-9][0-9]{9,14}$` in `01_schema.sql:33`.
+ */
 export const MOCK_TENANTS: TenantProfileSummary[] = [
   {
     id: '40000000-0000-0000-0000-000000000001',
@@ -102,7 +106,7 @@ export const MOCK_TENANTS: TenantProfileSummary[] = [
     propertyId: MOCK_PROPERTIES[0]!.id,
     fullName: 'Aarav Test Tenant',
     language: 'hi',
-    primaryPhone: '9000000001',
+    primaryPhone: '000-DEMO-0001',
     additionalPhone: null,
     archivedAt: null,
   },
@@ -112,7 +116,7 @@ export const MOCK_TENANTS: TenantProfileSummary[] = [
     propertyId: MOCK_PROPERTIES[0]!.id,
     fullName: 'Meera Exited Tenant',
     language: 'en',
-    primaryPhone: '9000000002',
+    primaryPhone: '000-DEMO-0002',
     additionalPhone: null,
     archivedAt: null,
   },
