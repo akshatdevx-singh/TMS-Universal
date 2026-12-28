@@ -1,0 +1,81 @@
+{
+  "app": {
+    "name": "TMS Universal",
+    "mockBadge": "Mock Mode",
+    "languageLabel": "Language"
+  },
+  "nav": {
+    "home": "Home",
+    "properties": "Properties",
+    "tenants": "Tenants",
+    "money": "Money",
+    "settings": "Settings"
+  },
+  "auth": {
+    "loginTitle": "Sign in to TMS Universal",
+    "loginSubtitle": "Authentication method is pending final product confirmation. Choose a mock role below to preview the shell.",
+    "signInOwner": "Continue as Mock Owner",
+    "signInCoOwner": "Continue as Mock Co-Owner",
+    "signOut": "Sign Out",
+    "signedInAs": "Signed in as",
+    "roleOwner": "Owner",
+    "roleCoOwner": "Co-Owner"
+  },
+  "workspace": {
+    "title": "Select Workspace",
+    "subtitle": "Workspace provisioning is pending final product confirmation. Using mock workspace.",
+    "current": "Current Workspace",
+    "openHome": "Open Home"
+  },
+  "home": {
+    "title": "Home",
+    "subtitle": "Milestone 1 foundation shell. Financial summaries are static mock values.",
+    "propertiesCount": "Properties",
+    "activeAccounts": "Active Accounts",
+    "pendingBills": "Open Bills (Mock)"
+  },
+  "properties": {
+    "title": "Properties",
+    "subtitle": "Property, floor, unit, and meter management will be implemented in Milestone 2.",
+    "unitsLabel": "Units",
+    "occupied": "Occupied",
+    "vacant": "Vacant"
+  },
+  "tenants": {
+    "title": "Tenants",
+    "subtitle": "Tenant onboarding, documents, and exit flows will be implemented in Milestones 3–5.",
+    "statusActive": "Active",
+    "statusSettlementPending": "Settlement Pending",
+    "statusClosed": "Closed"
+  },
+  "money": {
+    "title": "Billing & Money",
+    "subtitle": "Billing, payment recording, and common-water workflows will be implemented in Milestone 4.",
+    "billStatusPartial": "Partial",
+    "billStatusPaid": "Paid",
+    "billStatusPending": "Pending",
+    "billStatusCancelled": "Cancelled",
+    "overdue": "Overdue"
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Workspace administration and preferences.",
+    "languageSection": "App Language",
+    "roleSection": "Mock Session Role",
+    "provisionalNote": "Milestone 1 uses mock data only. No Supabase connection is active."
+  },
+  "portal": {
+    "title": "Tenant Portal",
+    "placeholderNotice": "Tenant Portal API contract is pending Edge Function source verification. This is a presentation placeholder.",
+    "tokenLabel": "Portal Link Reference"
+  },
+  "states": {
+    "loading": "Loading...",
+    "emptyTitle": "Nothing here yet",
+    "emptyDescription": "No records are available to display.",
+    "errorTitle": "Something went wrong",
+    "retry": "Try Again",
+    "unauthorizedTitle": "Access Restricted",
+    "unauthorizedDescription": "You do not have permission to view this section."
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "app": {
+    "name": "TMS Universal",
+    "mockBadge": "मॉक मोड",
+    "languageLabel": "भाषा"
+  },
+  "nav": {
+    "home": "होम",
+    "properties": "प्रॉपर्टी",
+    "tenants": "किरायेदार",
+    "money": "हिसाब",
+    "settings": "सेटिंग्स"
+  },
+  "auth": {
+    "loginTitle": "TMS Universal में साइन इन करें",
+    "loginSubtitle": "साइन-इन का तरीका अभी तय होना बाकी है। ऐप देखने के लिए नीचे मॉक रोल चुनें।",
+    "signInOwner": "मॉक ओनर के रूप में आगे बढ़ें",
+    "signInCoOwner": "मॉक को-ओनर के रूप में आगे बढ़ें",
+    "signOut": "साइन आउट",
+    "signedInAs": "साइन इन:",
+    "roleOwner": "ओनर",
+    "roleCoOwner": "को-ओनर"
+  },
+  "workspace": {
+    "title": "वर्कस्पेस चुनें",
+    "subtitle": "वर्कस्पेस बनाना अभी तय होना बाकी है। मॉक वर्कस्पेस उपयोग हो रहा है।",
+    "current": "मौजूदा वर्कस्पेस",
+    "openHome": "होम खोलें"
+  },
+  "home": {
+    "title": "होम",
+    "subtitle": "माइलस्टोन 1 फाउंडेशन। यहाँ दिख रहे आँकड़े केवल मॉक हैं।",
+    "propertiesCount": "प्रॉपर्टी",
+    "activeAccounts": "चालू खाते",
+    "pendingBills": "बाकी बिल (मॉक)"
+  },
+  "properties": {
+    "title": "प्रॉपर्टी",
+    "subtitle": "प्रॉपर्टी, फ्लोर, कमरा और मीटर प्रबंधन माइलस्टोन 2 में बनेगा।",
+    "unitsLabel": "कमरे / यूनिट",
+    "occupied": "किराये पर",
+    "vacant": "खाली"
+  },
+  "tenants": {
+    "title": "किरायेदार",
+    "subtitle": "किरायेदार जोड़ना, दस्तावेज़ और खाली करना माइलस्टोन 3–5 में बनेगा।",
+    "statusActive": "चालू",
+    "statusSettlementPending": "हिसाब बाकी",
+    "statusClosed": "बंद"
+  },
+  "money": {
+    "title": "बिल और पैसे",
+    "subtitle": "बिल बनाना, भुगतान और पानी का हिसाब माइलस्टोन 4 में बनेगा।",
+    "billStatusPartial": "आंशिक जमा",
+    "billStatusPaid": "जमा",
+    "billStatusPending": "बाकी",
+    "billStatusCancelled": "रद्द",
+    "overdue": "तारीख निकल गई"
+  },
+  "settings": {
+    "title": "सेटिंग्स",
+    "subtitle": "वर्कस्पेस और ऐप की सेटिंग्स।",
+    "languageSection": "ऐप की भाषा",
+    "roleSection": "मॉक रोल",
+    "provisionalNote": "माइलस्टोन 1 में केवल मॉक डेटा है। अभी Supabase जुड़ा नहीं है।"
+  },
+  "portal": {
+    "title": "किरायेदार पोर्टल",
+    "placeholderNotice": "पोर्टल API विवरण अभी सत्यापित होना बाकी है। यह केवल एक प्लेसहोल्डर स्क्रीन है।",
+    "tokenLabel": "पोर्टल लिंक"
+  },
+  "states": {
+    "loading": "लोड हो रहा है...",
+    "emptyTitle": "अभी कोई जानकारी नहीं है",
+    "emptyDescription": "दिखाने के लिए कोई रिकॉर्ड उपलब्ध नहीं है।",
+    "errorTitle": "कुछ गड़बड़ हो गई",
+    "retry": "फिर से कोशिश करें",
+    "unauthorizedTitle": "अनुमति नहीं है",
+    "unauthorizedDescription": "आपको यह हिस्सा देखने की अनुमति नहीं है।"
+  }
+}
